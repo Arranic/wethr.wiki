@@ -16,6 +16,7 @@ DESIGN: Home Screen: ------ Display current weather conditions for the user's cu
 
 Forecast Screen: ------ Display a 7-day forecast ------ Include details such as highs, lows, and weather icons indicating the type of weather: rainy, sunny, partly cloudy, foggy, etc.
 
-Weather Alerts Screen: ------ Notify users of weather alerts or warnings affecting their location ------ Provide relevant details and instructions
+Settings Screen: ------ Allow users to customize settings, including temperature units (Celsius/Fahrenheit)
 
-Settings Screen: ------ Allow users to customize settings, including temperature units (Celsius/Fahrenheit) ------ Provide options for app preferences and notifications
+Wireframe:
+![wethr wireframe](https://github.com/Arranic/wethr/assets/72086846/dff40722-e1e0-442d-a1a4-ff16f799e1fb)
