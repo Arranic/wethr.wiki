@@ -15,4 +15,5 @@ FUNCTIONALITY: ------ Current weather: Display current weather conditions, inclu
 DESIGN: Home Screen: ------ Display current weather conditions for the user's current location ------ Display hourly forecast for the current day
 
 Wireframe:
-![wethr wireframe](https://github.com/Arranic/wethr/assets/72086846/dff40722-e1e0-442d-a1a4-ff16f799e1fb)
+![image](https://github.com/Arranic/wethr/assets/72086846/13449442-b99c-4af9-a499-5336f1cbf1cf)
+
