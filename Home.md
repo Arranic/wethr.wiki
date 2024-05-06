@@ -6,17 +6,13 @@ PROBLEM ADDRESSED: This app will provide a meaningful display of the weather for
 
 PLATFORM: The app will target the Android mobile platform.
 
-FRONT END: The front end will be developed using the Android-native Kotlin language to ensure optimal performance can be achieved.
+FRONT END: The front end will be developed using the Java language to ensure optimal performance can be achieved.
 
-BACK END: The back end will use Node.js to handle data retrieval from weather APIs and other server-side logic.
+BACK END: The back end uses Java to trigger a weather API and parses the JSON data. 
 
-FUNCTIONALITY: ------ Current weather: Display current weather conditions, including temperature, humidty, and wind speed. ------ Forecast: Display location-based forecast information for the next 7 days ------ Weather Alerts: Notify application users of weather alerts or warnings ------ Customization: Let users adjust the settings to their preferred measurement of Celsius or Farenheit
+FUNCTIONALITY: ------ Current weather: Display current weather conditions, including temperature, and wind speed.
 
-DESIGN: Home Screen: ------ Display current weather conditions for the user's current location ------ Provide options for accessing forecasts and settings
-
-Forecast Screen: ------ Display a 7-day forecast ------ Include details such as highs, lows, and weather icons indicating the type of weather: rainy, sunny, partly cloudy, foggy, etc.
-
-Settings Screen: ------ Allow users to customize settings, including temperature units (Celsius/Fahrenheit)
+DESIGN: Home Screen: ------ Display current weather conditions for the user's current location ------ Display hourly forecast for the current day
 
 Wireframe:
 ![wethr wireframe](https://github.com/Arranic/wethr/assets/72086846/dff40722-e1e0-442d-a1a4-ff16f799e1fb)
